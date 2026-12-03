@@ -17,14 +17,14 @@ One entry of an account search: either a user or a group.
 | **lastName** | **String** | The user last name. | [optional] [nullable] |
 | **userName** | **String** | The user username. | [optional] [nullable] |
 | **email** | **String** (email) | The user email. | [optional] [nullable] |
-| **contacts** | [**List**](contact.md) | The list of user contacts. | [optional] [nullable] |
+| **contacts** | [**List**](contact.md) | The list of user contacts. Not returned to a User or a Guest for another account, as they have no access to  the contacts of the portal. | [optional] [nullable] |
 | **status** | [**EmployeeStatus**](employee-status.md) | The user status. | [optional] [enum: `1`, `2`, `4`, `5`, `7`] |
 | **activationStatus** | [**EmployeeActivationStatus**](employee-activation-status.md) | The user activation status. | [optional] [enum: `0`, `1`, `2`, `4`] |
 | **terminated** | [**ApiDateTime**](api-date-time.md) | The date when the user account was terminated. | [optional] |
 | **department** | **String** | The user department. | [optional] [nullable] |
-| **groups** | [**List**](group-summary-dto.md) | The list of user groups. | [optional] [nullable] |
-| **location** | **String** | The user location. | [optional] [nullable] |
-| **notes** | **String** | The user notes. | [optional] [nullable] |
+| **groups** | [**List**](group-summary-dto.md) | The list of user groups. Not returned to a User or a Guest for another account. | [optional] [nullable] |
+| **location** | **String** | The user location. Not returned to a User or a Guest for another account. | [optional] [nullable] |
+| **notes** | **String** | The user notes. Not returned to a User or a Guest for another account. | [optional] [nullable] |
 | **isAdmin** | **Boolean** | Specifies if the user is an administrator or not. | [optional] |
 | **isRoomAdmin** | **Boolean** | Specifies if the user is a room administrator or not. | [optional] |
 | **isLDAP** | **Boolean** | Specifies if the LDAP settings are enabled for the group or not. | [required] |
@@ -33,8 +33,8 @@ One entry of an account search: either a user or a group.
 | **isVisitor** | **Boolean** | Specifies if the user is a portal visitor or not. | [optional] |
 | **isCollaborator** | **Boolean** | Specifies if the user is a portal collaborator or not. | [optional] |
 | **cultureName** | **String** | The user culture code. | [optional] [nullable] |
-| **mobilePhone** | **String** | The user mobile phone number. | [optional] [nullable] |
-| **mobilePhoneActivationStatus** | [**MobilePhoneActivationStatus**](mobile-phone-activation-status.md) | The mobile phone activation status. | [optional] [enum: `0`, `1`] |
+| **mobilePhone** | **String** | The user mobile phone number. Not returned to a User or a Guest for another account. | [optional] [nullable] |
+| **mobilePhoneActivationStatus** | [**MobilePhoneActivationStatus**](mobile-phone-activation-status.md) | The mobile phone activation status. For another account a User or a Guest always gets the default value,  as the phone itself is not returned to them. | [optional] [enum: `0`, `1`] |
 | **isSSO** | **Boolean** | Specifies if the SSO settings are enabled for the user or not. | [optional] |
 | **theme** | [**DarkThemeSettingsType**](dark-theme-settings-type.md) | The user theme settings. | [optional] [enum: `Base`, `Dark`, `System`] |
 | **quotaLimit** | **Long** (int64) | The user quota limit. | [optional] [nullable] |

@@ -81,10 +81,13 @@ The types the endpoints take and return.
 - [AiConfigDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-config-dto.md)
 - [AiContextFolder](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-context-folder.md)
 - [AiContextRoom](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-context-room.md)
+- [AiContextRoomKind](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-context-room-kind.md)
 - [AiContextRoomRef](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-context-room-ref.md)
 - [AiCreateProfileInput](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-create-profile-input.md)
 - [AiCreatePromptInput](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-create-prompt-input.md)
+- [AiDocspaceProfile](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-docspace-profile.md)
 - [AiEditorToolsCallRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-editor-tools-call-request.md)
+- [AiEditorToolsCallRequest.knowledgeRoomIds item](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-editor-tools-call-request-knowledge-room-ids-item.md)
 - [AiEmbeddingPriceDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-embedding-price-dto.md)
 - [AiEmbeddingProviderType](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-embedding-provider-type.md)
 - [AiEntryMetadata](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-entry-metadata.md)
@@ -156,6 +159,8 @@ The types the endpoints take and return.
 - [AiReasoningSupport](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-reasoning-support.md)
 - [AiRegenerateStreamRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-regenerate-stream-request.md)
 - [AiResolvedAssignment](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-resolved-assignment.md)
+- [AiRoomProjectArrayWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-room-project-array-wrapper.md)
+- [AiRoomProjectDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-room-project-dto.md)
 - [AiRoomSkill](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-room-skill.md)
 - [AiSendCustomRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-send-custom-request.md)
 - [AiSendRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-send-request.md)
@@ -170,9 +175,11 @@ The types the endpoints take and return.
 - [AiSkillsGenerateRequest.destId](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-skills-generate-request-dest-id.md)
 - [AiSkillsRoomDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-skills-room-dto.md)
 - [AiSkillsWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-skills-wrapper.md)
+- [AiStreamErrorEvent](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-stream-error-event.md)
 - [AiSuccessResponse](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-success-response.md)
 - [AiSuggestedQuestion](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-suggested-question.md)
 - [AiSuggestedQuestionsResult](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-suggested-questions-result.md)
+- [AiTemplatesInstallRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-templates-install-request.md)
 - [AiThread](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-thread.md)
 - [AiThreadMessageLike](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-thread-message-like.md)
 - [AiThreadMessageLike.content](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-thread-message-like-content.md)
@@ -222,6 +229,7 @@ The types the endpoints take and return.
 - [AppDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/app-dto.md)
 - [AppWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/app-wrapper.md)
 - [ApplyFilterOption](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/apply-filter-option.md)
+- [ApplyPromoCodeRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/apply-promo-code-request-dto.md)
 - [ArchiveRoomRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/archive-room-request.md)
 - [ArrayArrayWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/array-array-wrapper.md)
 - [AssignMetadataTemplates](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/assign-metadata-templates.md)
@@ -377,6 +385,7 @@ The types the endpoints take and return.
 - [DeepLinkConfigurationRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/deep-link-configuration-request-dto.md)
 - [DeepLinkDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/deep-link-dto.md)
 - [DeepLinkHandlingMode](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/deep-link-handling-mode.md)
+- [DeepLinkHandlingModeWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/deep-link-handling-mode-wrapper.md)
 - [DeepLinkSettingsRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/deep-link-settings-request-dto.md)
 - [DefaultProductRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/default-product-request-dto.md)
 - [DefaultTemplateItemDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/default-template-item-dto.md)
@@ -393,6 +402,7 @@ The types the endpoints take and return.
 - [DeleteRoomRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/delete-room-request.md)
 - [DeleteVersionBatchRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/delete-version-batch-request-dto.md)
 - [DepositDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/deposit-dto.md)
+- [DepositInitiator](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/deposit-initiator.md)
 - [DepositReportDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/deposit-report-dto.md)
 - [DepositReportWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/deposit-report-wrapper.md)
 - [DiscountCategoryDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/discount-category-dto.md)
@@ -590,6 +600,9 @@ The types the endpoints take and return.
 - [GeneratePresentationToolCallParametersDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/generate-presentation-tool-call-parameters-dto.md)
 - [GetReferenceDataDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/get-reference-data-dto.md)
 - [GobackConfigDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/goback-config-dto.md)
+- [GoodwillBalanceDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/goodwill-balance-dto.md)
+- [GoodwillBalanceWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/goodwill-balance-wrapper.md)
+- [GoodwillLotDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/goodwill-lot-dto.md)
 - [GreetingSettingsRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/greeting-settings-request-dto.md)
 - [GroupArrayWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/group-array-wrapper.md)
 - [GroupDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/group-dto.md)
@@ -639,6 +652,8 @@ The types the endpoints take and return.
 - [LicensorDetailsWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/licensor-details-wrapper.md)
 - [LinkAccountRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/link-account-request-dto.md)
 - [LinkAiProjectSourcesRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/link-ai-project-sources-request.md)
+- [LinkSecretWrapDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/link-secret-wrap-dto.md)
+- [LinkSecretWrapRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/link-secret-wrap-request.md)
 - [LinkType](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/link-type.md)
 - [LocationType](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/location-type.md)
 - [LockFileRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/lock-file-request.md)
@@ -656,6 +671,9 @@ The types the endpoints take and return.
 - [MailDomainSettingsRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/mail-domain-settings-request-dto.md)
 - [ManageFormFillingDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/manage-form-filling-dto.md)
 - [MemberRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/member-request-dto.md)
+- [MemberWebPluginArrayWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/member-web-plugin-array-wrapper.md)
+- [MemberWebPluginDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/member-web-plugin-dto.md)
+- [MemberWebPluginWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/member-web-plugin-wrapper.md)
 - [MembersRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/members-request.md)
 - [MentionArrayWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/mention-array-wrapper.md)
 - [MentionDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/mention-dto.md)
@@ -702,6 +720,7 @@ The types the endpoints take and return.
 - [ObjectArrayWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/object-array-wrapper.md)
 - [OperationDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/operation-dto.md)
 - [OperationOrderType](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/operation-order-type.md)
+- [OperationSourceDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/operation-source-dto.md)
 - [OperationStatus](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/operation-status.md)
 - [OperationTokenUsageDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/operation-token-usage-dto.md)
 - [OperationType](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/operation-type.md)
@@ -739,6 +758,9 @@ The types the endpoints take and return.
 - [ProductAdministratorWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/product-administrator-wrapper.md)
 - [ProductQuantityType](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/product-quantity-type.md)
 - [ProductType](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/product-type.md)
+- [PromoCodeDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/promo-code-dto.md)
+- [PromoCodeStatus](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/promo-code-status.md)
+- [PromoCodeWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/promo-code-wrapper.md)
 - [ProviderArrayWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/provider-array-wrapper.md)
 - [ProviderDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/provider-dto.md)
 - [ProviderFilter](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/provider-filter.md)
@@ -820,8 +842,10 @@ The types the endpoints take and return.
 - [SetAppSettingsRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/set-app-settings-request.md)
 - [SetAuditLifetimeSettingsRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/set-audit-lifetime-settings-request.md)
 - [SetCustomFields](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/set-custom-fields.md)
+- [SetDeepLinkHandlingModeRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/set-deep-link-handling-mode-request-dto.md)
 - [SetFormFieldChangesRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/set-form-field-changes-request.md)
 - [SetManagerRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/set-manager-request.md)
+- [SetMemberWebPluginRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/set-member-web-plugin-request.md)
 - [SetMetadataValues](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/set-metadata-values.md)
 - [SetParticipantServiceLimitsRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/set-participant-service-limits-request-dto.md)
 - [SetPublicDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/set-public-dto.md)
@@ -1023,6 +1047,7 @@ The types the endpoints take and return.
 - [WebItemSecurityRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/web-item-security-request-dto.md)
 - [WebItemsSecurityRequestDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/web-items-security-request-dto.md)
 - [WebPluginArrayWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/web-plugin-array-wrapper.md)
+- [WebPluginBaseDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/web-plugin-base-dto.md)
 - [WebPluginDto](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/web-plugin-dto.md)
 - [WebPluginRequest](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/web-plugin-request.md)
 - [WebPluginWrapper](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/web-plugin-wrapper.md)
@@ -1064,8 +1089,12 @@ The types the endpoints take and return.
 - [aiMetaGenerate 200 response.skipped item](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-meta-generate-200-response-skipped-item.md)
 - [aiMetaGenerate 200 response.sources item](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-meta-generate-200-response-sources-item.md)
 - [aiMetaGenerate 402 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-meta-generate-402-response.md)
-- [aiOpenaiChatCompletions 403 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-openai-chat-completions-403-response.md)
-- [aiOpenaiChatCompletions 403 response.error](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-openai-chat-completions-403-response-error.md)
+- [aiMetaGenerate 422 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-meta-generate-422-response.md)
+- [aiMetaGenerate 422 response.anyOf](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-meta-generate-422-response-any-of.md)
+- [aiMetaGenerate 422 response.anyOf.skipped item](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-meta-generate-422-response-any-of-skipped-item.md)
+- [aiMetaGenerate 502 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-meta-generate-502-response.md)
+- [aiOpenaiChatCompletions 400 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-openai-chat-completions-400-response.md)
+- [aiOpenaiChatCompletions 400 response.error](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-openai-chat-completions-400-response-error.md)
 - [aiOpenaiImagesGenerations 403 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-openai-images-generations-403-response.md)
 - [aiOpenaiImagesGenerations 403 response.error](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-openai-images-generations-403-response-error.md)
 - [aiProfilesCreate 400 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-profiles-create-400-response.md)
@@ -1074,13 +1103,33 @@ The types the endpoints take and return.
 - [aiProfilesListProviderModels 400 response.anyOf](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-profiles-list-provider-models-400-response-any-of.md)
 - [aiProfilesTestConnection 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-profiles-test-connection-200-response.md)
 - [aiProfilesTestConnection 200 response.anyOf](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-profiles-test-connection-200-response-any-of.md)
+- [aiPromptsCreateFolder 400 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-prompts-create-folder-400-response.md)
+- [aiPromptsCreate 400 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-prompts-create-400-response.md)
+- [aiPromptsImportBundle 400 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-prompts-import-bundle-400-response.md)
+- [aiSendWithStream 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-send-with-stream-200-response.md)
+- [aiSend 409 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-send-409-response.md)
+- [aiSettingsGetDocumentAgent 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-settings-get-document-agent-200-response.md)
+- [aiSettingsGetPluginAgent 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-settings-get-plugin-agent-200-response.md)
+- [aiSettingsSetDocumentAgent 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-settings-set-document-agent-200-response.md)
 - [aiSkillsCreate 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-skills-create-200-response.md)
 - [aiSkillsGenerate 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-skills-generate-200-response.md)
+- [aiTemplatesInstall 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-templates-install-200-response.md)
+- [aiTemplatesInstall 200 response.skillSets item](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-templates-install-200-response-skill-sets-item.md)
+- [aiTemplatesInstall 400 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-templates-install-400-response.md)
+- [aiTemplatesInstall 400 response.anyOf](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-templates-install-400-response-any-of.md)
+- [aiTemplatesInstall 400 response.anyOf.agent](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-templates-install-400-response-any-of-agent.md)
+- [aiTemplatesInstall 400 response.anyOf.skillSets item](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-templates-install-400-response-any-of-skill-sets-item.md)
+- [aiTemplatesInstall 400 response.anyOf.unconfirmed](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-templates-install-400-response-any-of-unconfirmed.md)
+- [aiTemplatesList 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-templates-list-200-response.md)
+- [aiTemplatesList 200 response.agents item](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-templates-list-200-response-agents-item.md)
+- [aiTemplatesList 200 response.skillSets item](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-templates-list-200-response-skill-sets-item.md)
 - [aiThreadsAppendUserMessage 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-threads-append-user-message-200-response.md)
 - [aiThreadsRegenerateTitle 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-threads-regenerate-title-200-response.md)
 - [aiToolsListSystemTools 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-tools-list-system-tools-200-response.md)
 - [aiVectorizationStartTask 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-vectorization-start-task-200-response.md)
 - [aiWebSearchConfigure 400 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-web-search-configure-400-response.md)
+- [aiWebSearchTestConnection 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-web-search-test-connection-200-response.md)
+- [aiWebSearchTestConnection 200 response.anyOf](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/ai-web-search-test-connection-200-response-any-of.md)
 - [exchangeToken 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/exchange-token-200-response.md)
 - [getPortalPrices 200 response](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/get-portal-prices-200-response.md)
 - [getPortalPrices 200 response.links item](https://api.onlyoffice.com/docspace/api-backend/usage-api/models/get-portal-prices-200-response-links-item.md)
@@ -1196,6 +1245,7 @@ The types the endpoints take and return.
 
 - [Get AI settings](https://api.onlyoffice.com/docspace/api-backend/usage-api/ai/settings/ai-settings-get.md): GET /api/2.0/ai/config
 - [Get the document agent settings](https://api.onlyoffice.com/docspace/api-backend/usage-api/ai/settings/ai-settings-get-document-agent.md): GET /api/2.0/ai/document-agent/settings
+- [Get the availability of the plugin agent](https://api.onlyoffice.com/docspace/api-backend/usage-api/ai/settings/ai-settings-get-plugin-agent.md): GET /api/2.0/ai/plugin-agent
 - [Get the tool permission mode](https://api.onlyoffice.com/docspace/api-backend/usage-api/ai/settings/ai-settings-get-tool-mode.md): GET /api/2.0/ai/config/tool-mode
 - [Get user AI settings](https://api.onlyoffice.com/docspace/api-backend/usage-api/ai/settings/ai-settings-get-user.md): GET /api/2.0/ai/config/user
 - [Get vectorization settings](https://api.onlyoffice.com/docspace/api-backend/usage-api/ai/settings/ai-settings-get-vectorization.md): GET /api/2.0/ai/config/vectorization
@@ -1208,6 +1258,11 @@ The types the endpoints take and return.
 
 - [Create a skill from the template](https://api.onlyoffice.com/docspace/api-backend/usage-api/ai/skills/ai-skills-create.md): POST /api/2.0/ai/skills/create
 - [Generate a skill](https://api.onlyoffice.com/docspace/api-backend/usage-api/ai/skills/ai-skills-generate.md): POST /api/2.0/ai/skills/generate
+
+#### templates
+
+- [Install a template](https://api.onlyoffice.com/docspace/api-backend/usage-api/ai/templates/ai-templates-install.md): POST /api/2.0/ai/templates/install
+- [Get the templates](https://api.onlyoffice.com/docspace/api-backend/usage-api/ai/templates/ai-templates-list.md): GET /api/2.0/ai/templates
 
 #### threads
 
@@ -1347,6 +1402,7 @@ The types the endpoints take and return.
 - [Get file download link](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/files/get-presigned-uri.md): GET /api/2.0/files/file/{fileId}/presigneduri
 - [Get users for document protection](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/files/get-protected-file-users.md): GET /api/2.0/files/file/{fileId}/protectusers
 - [Resolve a spreadsheet reference](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/files/get-reference-data.md): POST /api/2.0/files/file/referencedata
+- [Check the template gallery](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/files/get-template-gallery-available.md): GET /api/2.0/files/templategallery/available
 - [Get form report generation status](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/files/get-xlsx.md): GET /api/2.0/files/file/{fileId}/xlsx
 - [Check the PDF file](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/files/is-form-pdf.md): GET /api/2.0/files/file/{fileId}/isformpdf
 - [Lock a file](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/files/lock-file.md): PUT /api/2.0/files/file/{fileId}/lock
@@ -1482,7 +1538,9 @@ The types the endpoints take and return.
 - [Hide the confirmation dialog when converting](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/settings/hide-confirm-convert.md): PUT /api/2.0/files/hideconfirmconvert
 - [Hide confirmation dialog when changing room lifetime settings](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/settings/hide-confirm-room-lifetime.md): PUT /api/2.0/files/hideconfirmroomlifetime
 - [Keep the default file name](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/settings/keep-new-file-name.md): PUT /api/2.0/files/keepnewfilename
+- [Change the private room links setting](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/settings/private-room-links.md): PUT /api/2.0/files/settings/external/private
 - [Reset the default template setting](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/settings/reset-default-template.md): DELETE /api/2.0/files/settings/defaulttemplate
+- [Set the deep link handling mode](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/settings/set-deep-link-handling-mode.md): PUT /api/2.0/files/deeplinkhandlingmode
 - [Change the default template setting](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/settings/set-default-template.md): PUT /api/2.0/files/settings/defaulttemplate
 - [Open document in the same browser tab](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/settings/set-open-editor-in-same-tab.md): PUT /api/2.0/files/settings/openeditorinsametab
 - [Organize rooms grouping](https://api.onlyoffice.com/docspace/api-backend/usage-api/files/settings/set-organize-rooms-grouping.md): PUT /api/2.0/files/settings/organizegrouping
@@ -1699,6 +1757,7 @@ The types the endpoints take and return.
 
 #### payment
 
+- [Redeem a promo code](https://api.onlyoffice.com/docspace/api-backend/usage-api/portal/payment/apply-promo-code.md): POST /api/2.0/portal/payment/promocode
 - [Calculate the wallet payment amount](https://api.onlyoffice.com/docspace/api-backend/usage-api/portal/payment/calculate-wallet-payment.md): PUT /api/2.0/portal/payment/calculatewallet
 - [Switch a wallet service](https://api.onlyoffice.com/docspace/api-backend/usage-api/portal/payment/change-tenant-wallet-service-state.md): POST /api/2.0/portal/payment/servicestate
 - [Start the monthly usage report](https://api.onlyoffice.com/docspace/api-backend/usage-api/portal/payment/create-customer-monthly-usage-report.md): POST /api/2.0/portal/payment/customer/usage/monthly/report
@@ -1713,6 +1772,7 @@ The types the endpoints take and return.
 - [Get the checkout setup page URL](https://api.onlyoffice.com/docspace/api-backend/usage-api/portal/payment/get-checkout-setup-url.md): GET /api/2.0/portal/payment/checkoutsetupurl
 - [Get the customer balance](https://api.onlyoffice.com/docspace/api-backend/usage-api/portal/payment/get-customer-balance.md): GET /api/2.0/portal/payment/customer/balance
 - [Get the wallet top-ups](https://api.onlyoffice.com/docspace/api-backend/usage-api/portal/payment/get-customer-deposits.md): GET /api/2.0/portal/payment/customer/deposits
+- [Get the bonus balance](https://api.onlyoffice.com/docspace/api-backend/usage-api/portal/payment/get-customer-goodwill.md): GET /api/2.0/portal/payment/customer/goodwill
 - [Get the customer information](https://api.onlyoffice.com/docspace/api-backend/usage-api/portal/payment/get-customer-info.md): GET /api/2.0/portal/payment/customerinfo
 - [Get the customer monthly usage](https://api.onlyoffice.com/docspace/api-backend/usage-api/portal/payment/get-customer-monthly-usage.md): GET /api/2.0/portal/payment/customer/usage/monthly
 - [Get the monthly usage report status](https://api.onlyoffice.com/docspace/api-backend/usage-api/portal/payment/get-customer-monthly-usage-report.md): GET /api/2.0/portal/payment/customer/usage/monthly/report
@@ -1832,8 +1892,11 @@ The types the endpoints take and return.
 
 - [Get the AI project model](https://api.onlyoffice.com/docspace/api-backend/usage-api/rooms/ai/get-project-model.md): GET /api/2.0/files/rooms/{id}/model
 - [Get the AI project sources](https://api.onlyoffice.com/docspace/api-backend/usage-api/rooms/ai/get-project-sources.md): GET /api/2.0/files/rooms/{id}/sources
+- [Get the AI projects of a room](https://api.onlyoffice.com/docspace/api-backend/usage-api/rooms/ai/get-room-projects.md): GET /api/2.0/files/rooms/{id}/projects
 - [Get the skills of an AI room](https://api.onlyoffice.com/docspace/api-backend/usage-api/rooms/ai/get-room-skills.md): GET /api/2.0/files/rooms/{id}/skills
 - [Get the skills of Instructions rooms](https://api.onlyoffice.com/docspace/api-backend/usage-api/rooms/ai/get-rooms-skills.md): GET /api/2.0/files/rooms/skills
+- [Get the AI thread artifacts](https://api.onlyoffice.com/docspace/api-backend/usage-api/rooms/ai/get-thread-artifacts.md): GET /api/2.0/files/rooms/{id}/threads/{threadId}/artifacts
+- [Get the AI thread attachments](https://api.onlyoffice.com/docspace/api-backend/usage-api/rooms/ai/get-thread-attachments.md): GET /api/2.0/files/rooms/{id}/threads/{threadId}/attachments
 - [Link sources to an AI project](https://api.onlyoffice.com/docspace/api-backend/usage-api/rooms/ai/link-project-sources.md): POST /api/2.0/files/rooms/{id}/sources
 - [Set the AI project model](https://api.onlyoffice.com/docspace/api-backend/usage-api/rooms/ai/set-project-model.md): PUT /api/2.0/files/rooms/{id}/model
 - [Unlink sources from an AI project](https://api.onlyoffice.com/docspace/api-backend/usage-api/rooms/ai/unlink-project-sources.md): DELETE /api/2.0/files/rooms/{id}/sources
@@ -2127,10 +2190,13 @@ The types the endpoints take and return.
 #### webplugins
 
 - [Add a web plugin](https://api.onlyoffice.com/docspace/api-backend/usage-api/settings/webplugins/add-web-plugin-from-file.md): POST /api/2.0/settings/webplugins
+- [Delete a member's web plugin](https://api.onlyoffice.com/docspace/api-backend/usage-api/settings/webplugins/delete-member-web-plugin.md): DELETE /api/2.0/settings/personalwebplugins/plugins/{userId}/{name}
 - [Delete a web plugin](https://api.onlyoffice.com/docspace/api-backend/usage-api/settings/webplugins/delete-web-plugin.md): DELETE /api/2.0/settings/webplugins/{name}
+- [List members' web plugins](https://api.onlyoffice.com/docspace/api-backend/usage-api/settings/webplugins/get-members-web-plugins.md): GET /api/2.0/settings/personalwebplugins/plugins
 - [Get a web plugin by name](https://api.onlyoffice.com/docspace/api-backend/usage-api/settings/webplugins/get-web-plugin.md): GET /api/2.0/settings/webplugins/{name}
 - [Get web plugins](https://api.onlyoffice.com/docspace/api-backend/usage-api/settings/webplugins/get-web-plugins.md): GET /api/2.0/settings/webplugins
 - [Refresh a web plugin](https://api.onlyoffice.com/docspace/api-backend/usage-api/settings/webplugins/refresh-web-plugin.md): PUT /api/2.0/settings/webplugins/{name}/refresh
+- [Switch a member's web plugin](https://api.onlyoffice.com/docspace/api-backend/usage-api/settings/webplugins/set-member-web-plugin.md): PUT /api/2.0/settings/personalwebplugins/plugins/{userId}/{name}
 - [Update a web plugin](https://api.onlyoffice.com/docspace/api-backend/usage-api/settings/webplugins/update-web-plugin.md): PUT /api/2.0/settings/webplugins/{name}
 
 ### ONLYOFFICE Apps ThirdParty API
