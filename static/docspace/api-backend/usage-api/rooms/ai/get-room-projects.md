@@ -4,17 +4,17 @@
 
 `GET /api/2.0/files/rooms/{id}/projects`
 
-Get the AI projects of a room
+Get the AI agents of a room
 
-Returns the AI projects that use a Knowledge or an Instructions room as a source, one page at a time.  Requires read access to the room. Other callers get 403.  The call is read-only.  It lists only the projects the caller may read.  A DocSpace admin reads every project.  Other callers read the projects they created or are members of.  So the list can be shorter than `linkedProjectsCount` of the room, which counts every project.  The call sorts the projects by title.  The total in the answer counts the listed projects of all pages.  A room that no listed project uses gives an empty list.  An unknown ID or another kind of room, such as an AI project, returns 404.  The call returns 400 if `count` or `startIndex` is out of range.  It also returns 403 if AI features are turned off on the portal.  To see the rooms that a project uses, use `GET api/2.0/files/rooms/{id}/sources`.
+Returns the AI agents that use a knowledge base or skill set as a source, one page at a time.  Requires read access to the room. Other callers get 403.  The call is read-only.  It lists only the agents the caller created or is a member of, for a DocSpace admin too.  So the list can be shorter than `linkedProjectsCount` of the room, which counts every agent.  The call sorts the agents by title.  The total in the answer counts the listed agents of all pages.  A room that no listed agent uses gives an empty list.  An unknown ID or another kind of room, such as an AI agent, returns 404.  The call returns 400 if `count` or `startIndex` is out of range.  It also returns 403 if AI features are turned off on the portal.  To see the sources of an agent, use `GET api/2.0/files/rooms/{id}/sources`.
 
 ## Parameters
 
 |Name | In | Type | Description | Notes |
 |------------- | ------------- | ------------- | ------------- | -------------|
-| **id** | path | **Integer** (int32) | ID of the Knowledge or Instructions room. Take it from `GET api/2.0/files/rooms` with `searchArea=AiHub`. | [required] [example: `17001`] |
-| **count** | query | **Integer** (int32) | The size of the page: the maximum number of projects to return. | [optional] [example: `25`] [min: 1] [max: 100] |
-| **startIndex** | query | **Integer** (int32) | The number of projects to skip from the start of the list sorted by title. | [optional] [example: `0`] [min: 0] [max: 2147483647] |
+| **id** | path | **Integer** (int32) | ID of the knowledge base or skill set. Take it from `GET api/2.0/files/rooms` with `searchArea=AiHub`. | [required] [example: `17001`] |
+| **count** | query | **Integer** (int32) | The size of the page: the maximum number of agents to return. | [optional] [example: `25`] [min: 1] [max: 100] |
+| **startIndex** | query | **Integer** (int32) | The number of agents to skip from the start of the list sorted by title. | [optional] [example: `0`] [min: 0] [max: 2147483647] |
 
 ## Example
 
@@ -259,15 +259,15 @@ main();
 
 | Status code | Description | Type | Response headers |
 |------------- | ------------- | ------------- | -------------|
-| **200** | One page of the AI projects that use the room and that the caller may read | [**AiRoomProjectArrayWrapper**](../../models/ai-room-project-array-wrapper.md) | `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset` |
+| **200** | One page of the AI agents that use the room and that the caller may read | [**AiRoomProjectArrayWrapper**](../../models/ai-room-project-array-wrapper.md) | `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset` |
 | **400** | `count` is outside its allowed range or `startIndex` is negative | - | - |
 | **403** | The caller may not read the room, or the AI features are turned off on the portal | - | - |
-| **404** | No Knowledge or Instructions room has this id | - | - |
+| **404** | No knowledge base or skill set has this id | - | - |
 | **401** | Unauthorized | [**ErrorApiResponse**](../../models/error-api-response.md) | - |
 | **429** | Too Many Requests. | [**ErrorApiResponse**](../../models/error-api-response.md) | `Retry-After` |
 | **500** | Internal Server Error. | [**ErrorApiResponse**](../../models/error-api-response.md) | - |
-| **502** | Bad Gateway. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
-| **503** | Service Unavailable. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
+| **502** | Bad Gateway. Returned by the server when a service it depends on fails, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
+| **503** | Service Unavailable. Returned by the server, with a Retry-After header, when another request holds the same data, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
 
 ## Return type
 

@@ -6,7 +6,7 @@
 
 Get the webhook triggers
 
-Returns the events that a webhook subscription can listen to. Any signed-in user can call it, including a  guest. The developer tools restriction does not apply here. The call is read-only. The list is the same for  every portal and has no paging. It shows user, group, file, folder, room, form, and agent events, in this  order. To build `triggers`, add the `id` values of the wanted events. The entry `*` has the value 0 and means  every event that the role of the creator allows. Use it alone. The `available` field shows whether your role  can subscribe to the event. The list also includes the events that your role cannot use. The portal refuses  such an event when you create or change a subscription.
+Returns the events that a webhook subscription can listen to. Any signed-in user can call it, including a guest.  The developer tools restriction does not apply here. The call is read-only. The list is the same for every  portal and has no paging. It shows user, group, file, folder, room, form, agent, skill set, and knowledge base  events, in this order. To build `triggers`, add the `id` values of the wanted events. The entry `*` has the  value 0 and means every event that the role of the creator allows. Use it alone. The `available` field shows  whether your role can subscribe to the event. The list also includes the events that your role cannot use. The  portal refuses such an event when you create or change a subscription.
 
 ## Parameters
 This endpoint does not need any parameter.
@@ -254,8 +254,8 @@ main();
 | **401** | Unauthorized | [**ErrorApiResponse**](../../models/error-api-response.md) | - |
 | **429** | Too Many Requests. | [**ErrorApiResponse**](../../models/error-api-response.md) | `Retry-After` |
 | **500** | Internal Server Error. | [**ErrorApiResponse**](../../models/error-api-response.md) | - |
-| **502** | Bad Gateway. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
-| **503** | Service Unavailable. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
+| **502** | Bad Gateway. Returned by the server when a service it depends on fails, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
+| **503** | Service Unavailable. Returned by the server, with a Retry-After header, when another request holds the same data, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
 
 ## Return type
 

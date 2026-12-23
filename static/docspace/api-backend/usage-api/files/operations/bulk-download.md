@@ -292,14 +292,14 @@ main();
 | Status code | Description | Type | Response headers |
 |------------- | ------------- | ------------- | -------------|
 | **200** | The download operations of the caller, the one just queued included | [**FileOperationArrayWrapper**](../../models/file-operation-array-wrapper.md) | `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset` |
-| **400** | The request body cannot be read, or an item of `fileConvertIds` has no `key` or `value`, or a non-empty `value` that is not Latin letters and digits with an optional leading dot | - | - |
+| **400** | The request body cannot be read, an item of `fileConvertIds` has no `key` or `value` or has a non-empty `value` that is not Latin letters and digits with an optional leading dot, or a number in `folderIds`, `fileIds` or a `key` is not a 32-bit integer | - | - |
 | **401** | The caller is not signed in and holds no external link | - | - |
 | **403** | The caller can download none of the listed items that exist, counted separately for the portal's own items and for those on third-party accounts, or another download of theirs is still queued or running | - | - |
 | **404** | None of the listed items exists, counted separately for the portal's own items and for those on third-party accounts | - | - |
 | **429** | Too Many Requests. | [**ErrorApiResponse**](../../models/error-api-response.md) | `Retry-After` |
 | **500** | Internal Server Error. | [**ErrorApiResponse**](../../models/error-api-response.md) | - |
-| **502** | Bad Gateway. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
-| **503** | Service Unavailable. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
+| **502** | Bad Gateway. Returned by the server when a service it depends on fails, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
+| **503** | Service Unavailable. Returned by the server, with a Retry-After header, when another request holds the same data, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
 
 ## Return type
 

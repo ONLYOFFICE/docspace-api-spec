@@ -294,13 +294,13 @@ main();
 | **200** | The masked phone number the code was sent to and the moment that code expires - no authentication token yet | [**AuthenticationTokenWrapper**](../models/authentication-token-wrapper.md) | `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset` |
 | **400** | The request body could not be validated, for example `confirmData.email` is not an email address | - | - |
 | **401** | The password, the confirmation key or the third-party profile was rejected | - | - |
-| **403** | The user is disabled, or too many failed attempts have blocked further sign-ins for these credentials | - | - |
+| **403** | The user is disabled, too many failed attempts have blocked further sign-ins for these credentials, or the phone number has been sent too many SMS codes | - | - |
 | **404** | No user of this portal matches the credentials in the request body | - | - |
 | **405** | SMS two-factor is not available on the portal or not required for this user, so there is no code to send | - | - |
 | **429** | The portal rate limiter rejected the call - retry after the interval in the `Retry-After` header | [**ErrorApiResponse**](../models/error-api-response.md) | `Retry-After` |
 | **500** | Internal Server Error. | [**ErrorApiResponse**](../models/error-api-response.md) | - |
-| **502** | Bad Gateway. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
-| **503** | Service Unavailable. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
+| **502** | Bad Gateway. Returned by the server when a service it depends on fails, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
+| **503** | Service Unavailable. Returned by the server, with a Retry-After header, when another request holds the same data, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
 
 ## Return type
 

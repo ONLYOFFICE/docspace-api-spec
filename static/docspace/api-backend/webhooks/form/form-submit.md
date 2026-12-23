@@ -6,7 +6,11 @@
 
 Sent on the `form.submit` event. The body is a FormSubmitDelivery, whose `payload` is a FormSubmitPayload. Roles that may subscribe to it: `DocSpaceAdmin`, `RoomAdmin`, `User`.
 
-No REST API operation raises it; it is raised by the editor when a user submits a filled form.
+Raised by these REST API operations:
+
+- [`POST api/2.0/docs/fillform`](../../usage-api/docs/fill-form.md) (Fill a form), when the queued fill submits the form with `submit`
+
+Also raised by the editor when a user submits a filled form.
 
 ## Request headers
 

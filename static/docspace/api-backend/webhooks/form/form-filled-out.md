@@ -6,7 +6,11 @@
 
 Sent on the `form.filled.out` event. The body is a FileDelivery, whose `payload` is a FilePayload. Roles that may subscribe to it: `DocSpaceAdmin`, `RoomAdmin`, `User`.
 
-No REST API operation raises it; it is raised by the editor when the last role of a form in a virtual data room submits it.
+Raised by these REST API operations:
+
+- [`POST api/2.0/docs/fillform`](../../usage-api/docs/fill-form.md) (Fill a form), when the last role of a form in a virtual data room submits it with `submit`
+
+Also raised by the editor when the last role of a form in a virtual data room submits it.
 
 ## Request headers
 

@@ -87,7 +87,7 @@ All URIs are relative to *https://yourportal.onlyoffice.com*, where the host is 
 | [**getFormsFolder**](folders/get-forms-folder.md) | **GET** /api/2.0/files/@forms | Get the Forms section |
 | [**getMyFolder**](folders/get-my-folder.md) | **GET** /api/2.0/files/@my | Get the My documents section |
 | [**getNewFolderItems**](folders/get-new-folder-items.md) | **GET** /api/2.0/files/\{folderId\}/news | Get new folder items |
-| [**getPrivateRoomsFolder**](folders/get-private-rooms-folder.md) | **GET** /api/2.0/files/@private | Get the private rooms section |
+| [**getPrivateRoomsFolder**](folders/get-private-rooms-folder.md) | **GET** /api/2.0/files/@encrypted | Get the private rooms section |
 | [**getRecentFolder**](folders/get-recent-folder.md) | **GET** /api/2.0/files/recent | Get the Recent section |
 | [**getReportFolderHistory**](folders/get-report-folder-history.md) | **GET** /api/2.0/files/folder/\{folderId\}/log/report | Get the folder history report generation status |
 | [**getRootFolders**](folders/get-root-folders.md) | **GET** /api/2.0/files/@root | Get filtered sections |
@@ -188,7 +188,7 @@ All URIs are relative to *https://yourportal.onlyoffice.com*, where the host is 
 | [**hideConfirmConvert**](settings/hide-confirm-convert.md) | **PUT** /api/2.0/files/hideconfirmconvert | Hide the confirmation dialog when converting |
 | [**hideConfirmRoomLifetime**](settings/hide-confirm-room-lifetime.md) | **PUT** /api/2.0/files/hideconfirmroomlifetime | Hide confirmation dialog when changing room lifetime settings |
 | [**keepNewFileName**](settings/keep-new-file-name.md) | **PUT** /api/2.0/files/keepnewfilename | Keep the default file name |
-| [**privateRoomLinks**](settings/private-room-links.md) | **PUT** /api/2.0/files/settings/external/private | Change the private room links setting |
+| [**privateRoomLinks**](settings/private-room-links.md) | **PUT** /api/2.0/files/settings/external/encrypted | Change the private room links setting |
 | [**resetDefaultTemplate**](settings/reset-default-template.md) | **DELETE** /api/2.0/files/settings/defaulttemplate | Reset the default template setting |
 | [**setDeepLinkHandlingMode**](settings/set-deep-link-handling-mode.md) | **PUT** /api/2.0/files/deeplinkhandlingmode | Set the deep link handling mode |
 | [**setDefaultTemplate**](settings/set-default-template.md) | **PUT** /api/2.0/files/settings/defaulttemplate | Change the default template setting |

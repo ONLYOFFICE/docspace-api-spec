@@ -8,8 +8,8 @@ Sent on the `room.copied` event. The body is a RoomDelivery, whose `payload` is 
 
 Raised by these REST API operations:
 
-- [`PUT api/2.0/files/fileops/copy`](../../usage-api/files/operations/copy-batch-items.md) (Copy files and folders), for every listed room copied into its own section, an AI agent included
-- [`PUT api/2.0/files/fileops/duplicate`](../../usage-api/files/operations/duplicate-batch-items.md) (Duplicate files and folders), for every listed room, an AI agent included
+- [`PUT api/2.0/files/fileops/copy`](../../usage-api/files/operations/copy-batch-items.md) (Copy files and folders), for every listed room copied into its own section
+- [`PUT api/2.0/files/fileops/duplicate`](../../usage-api/files/operations/duplicate-batch-items.md) (Duplicate files and folders), for every listed room
 
 ## Request headers
 

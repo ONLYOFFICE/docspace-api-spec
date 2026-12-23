@@ -1,6 +1,6 @@
 # agent webhooks
 
-AI agents, which are rooms of their own kind and are delivered as rooms.
+AI agents of AI Chat.
 
 | Trigger | Request body |
 |------------- | -------------|

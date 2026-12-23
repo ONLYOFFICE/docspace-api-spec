@@ -58,16 +58,19 @@ All URIs are relative to *https://yourportal.onlyoffice.com*, where the host is 
 
 | Method | HTTP request | Description |
 |------------ | ------------- | -------------|
-| [**getProjectModel**](ai/get-project-model.md) | **GET** /api/2.0/files/rooms/\{id\}/model | Get the AI project model |
-| [**getProjectSources**](ai/get-project-sources.md) | **GET** /api/2.0/files/rooms/\{id\}/sources | Get the AI project sources |
-| [**getRoomProjects**](ai/get-room-projects.md) | **GET** /api/2.0/files/rooms/\{id\}/projects | Get the AI projects of a room |
+| [**createKnowledgeBaseFromRoom**](ai/create-knowledge-base-from-room.md) | **POST** /api/2.0/files/rooms/\{id\}/knowledgebase | Create knowledge base from a room |
+| [**getKnowledgeBaseCreatingStatus**](ai/get-knowledge-base-creating-status.md) | **GET** /api/2.0/files/rooms/knowledgebase/status | Get the knowledge base creation progress |
+| [**getKnowledgeBaseSourceSummary**](ai/get-knowledge-base-source-summary.md) | **GET** /api/2.0/files/rooms/\{id\}/knowledgebase/summary | Get the knowledge base source summary |
+| [**getProjectModel**](ai/get-project-model.md) | **GET** /api/2.0/files/rooms/\{id\}/model | Get the AI agent model |
+| [**getProjectSources**](ai/get-project-sources.md) | **GET** /api/2.0/files/rooms/\{id\}/sources | Get the AI agent sources |
+| [**getRoomProjects**](ai/get-room-projects.md) | **GET** /api/2.0/files/rooms/\{id\}/projects | Get the AI agents of a room |
 | [**getRoomSkills**](ai/get-room-skills.md) | **GET** /api/2.0/files/rooms/\{id\}/skills | Get the skills of an AI room |
-| [**getRoomsSkills**](ai/get-rooms-skills.md) | **GET** /api/2.0/files/rooms/skills | Get the skills of Instructions rooms |
+| [**getRoomsSkills**](ai/get-rooms-skills.md) | **GET** /api/2.0/files/rooms/skills | Get the skills of skill sets |
 | [**getThreadArtifacts**](ai/get-thread-artifacts.md) | **GET** /api/2.0/files/rooms/\{id\}/threads/\{threadId\}/artifacts | Get the AI thread artifacts |
 | [**getThreadAttachments**](ai/get-thread-attachments.md) | **GET** /api/2.0/files/rooms/\{id\}/threads/\{threadId\}/attachments | Get the AI thread attachments |
-| [**linkProjectSources**](ai/link-project-sources.md) | **POST** /api/2.0/files/rooms/\{id\}/sources | Link sources to an AI project |
-| [**setProjectModel**](ai/set-project-model.md) | **PUT** /api/2.0/files/rooms/\{id\}/model | Set the AI project model |
-| [**unlinkProjectSources**](ai/unlink-project-sources.md) | **DELETE** /api/2.0/files/rooms/\{id\}/sources | Unlink sources from an AI project |
+| [**linkProjectSources**](ai/link-project-sources.md) | **POST** /api/2.0/files/rooms/\{id\}/sources | Link sources to an AI agent |
+| [**setProjectModel**](ai/set-project-model.md) | **PUT** /api/2.0/files/rooms/\{id\}/model | Set the AI agent model |
+| [**unlinkProjectSources**](ai/unlink-project-sources.md) | **DELETE** /api/2.0/files/rooms/\{id\}/sources | Unlink sources from an AI agent |
 
 ## Groups
 

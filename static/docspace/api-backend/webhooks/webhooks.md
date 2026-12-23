@@ -73,4 +73,6 @@ ids already processed and drop a delivery whose id is among them. That is the re
 | [**folder**](folder/folder.md) | Folders, in rooms and in the personal section alike. |
 | [**room**](room/room.md) | Rooms. |
 | [**form**](form/form.md) | PDF forms: submitted, filled out by everyone, or stopped. |
-| [**agent**](agent/agent.md) | AI agents, which are rooms of their own kind and are delivered as rooms. |
+| [**agent**](agent/agent.md) | AI agents of AI Chat. |
+| [**skillSet**](skillset/skillset.md) | Skill sets of AI Chat. |
+| [**knowledgeBase**](knowledgebase/knowledgebase.md) | Knowledge bases of AI Chat. |

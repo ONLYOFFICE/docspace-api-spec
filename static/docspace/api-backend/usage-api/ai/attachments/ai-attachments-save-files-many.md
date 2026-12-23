@@ -302,14 +302,14 @@ main();
 | Status code | Description | Type | Response headers |
 |------------- | ------------- | ------------- | -------------|
 | **200** | The stored drafts, in the order they were sent. | [**List**](../../models/ai-attachment.md) | - |
-| **400** | `inputs` is not an array, names more than 100 files, or one of its entries is malformed. A body that is not valid JSON is refused with 400 as well. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
+| **400** | `inputs` is not an array, names more than 100 files, one of its entries is malformed, or the portal extracts no text from one of the files, as on the single-file operation, a file over the extraction size limit included. A body that is not valid JSON is refused with 400 as well. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
 | **401** | Missing `asc_auth_key` cookie or `Authorization` header. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
 | **403** | AI is disabled for this portal, the caller is a guest, or the room named by `entityId` is one the caller cannot open. Relayed from the DocSpace AI service or the Files API. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
 | **404** | One of the entries does not exist or the caller cannot read it. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
 | **413** | The request body is larger than 100 KB, the JSON parser's limit on this route. | **String** | - |
 | **500** | Unhandled failure. The reason is logged server-side and never echoed back. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
-| **502** | The AI provider could not be reached or answered with a failure of its own, or a DocSpace service answered with a body this service cannot read. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
-| **503** | The DocSpace AI service or the Files API is unavailable; its status is relayed as it came. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
+| **502** | The storage of one of the files did not send it in time: no byte for 30 seconds, or not the whole file within 5 minutes of starting to read it. No draft of the batch is created; the status is relayed from the DocSpace AI service. A DocSpace service that answered with a body this service cannot read gives 502 as well. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
+| **503** | The portal cannot extract text from any file now: the built-in extractor cannot start on this server, and the administrator has to look into it. No draft of the batch is created; the status is relayed from the DocSpace AI service. A DocSpace AI service or Files API that is unavailable relays its 503 as well. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
 
 ## Return type
 

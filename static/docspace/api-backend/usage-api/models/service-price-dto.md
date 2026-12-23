@@ -13,5 +13,3 @@ Represents a price of the service.
 | **timeBound** | [**TimeBoundDto**](time-bound-dto.md) | The period the price is effective in. | [optional] |
 | **status** | [**PriceStatus**](price-status.md) | The price status. | [optional] [enum: `0`, `1`, `2`] |
 | **created** | **Date** (date-time) | The date and time when the price was created. | [optional] [example: `2024-01-15T10:30:00Z`] |
-| **discountCategoryId** | **Integer** (int32) | The discount category ID. | [optional] [example: `12345`] [nullable] |
-| **discountCategory** | [**DiscountCategoryDto**](discount-category-dto.md) | The discount category. | [optional] |

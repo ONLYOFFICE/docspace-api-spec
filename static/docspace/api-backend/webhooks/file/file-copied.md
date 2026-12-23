@@ -10,6 +10,7 @@ Raised by these REST API operations:
 
 - [`PUT api/2.0/files/fileops/copy`](../../usage-api/files/operations/copy-batch-items.md) (Copy files and folders), for every copied file, and for files inside copied folders only within one storage
 - [`PUT api/2.0/files/fileops/duplicate`](../../usage-api/files/operations/duplicate-batch-items.md) (Duplicate files and folders), for every duplicated file, including the files inside duplicated folders and rooms
+- [`POST api/2.0/files/rooms/{id}/knowledgebase`](../../usage-api/rooms/ai/create-knowledge-base-from-room.md) (Create knowledge base from a room), for each file the queued job copies
 
 ## Request headers
 

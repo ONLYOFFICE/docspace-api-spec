@@ -1,5 +1,5 @@
 # AiSkillsRoomDto
-An Instructions room with its skills.
+A skill set with its skills.
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|

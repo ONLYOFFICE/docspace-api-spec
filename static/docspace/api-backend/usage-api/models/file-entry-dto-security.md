@@ -50,3 +50,4 @@ What the calling account may do with this entry, one flag per action, and the ch
 | **AnalyzeResponses** | **Boolean** |  | [optional] |
 | **CanUseAi** | **Boolean** |  | [optional] |
 | **HistoryExport** | **Boolean** |  | [optional] |
+| **CreateKnowledgeBase** | **Boolean** |  | [optional] |

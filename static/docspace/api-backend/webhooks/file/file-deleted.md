@@ -12,6 +12,7 @@ Raised by these REST API operations:
 - [`PUT api/2.0/files/fileops/delete`](../../usage-api/files/operations/delete-batch-items.md) (Delete files and folders), instead for a listed file deleted for good, not moved to the trash
 - [`PUT api/2.0/files/fileops/deleteversion`](../../usage-api/files/operations/delete-file-versions.md) (Delete file versions), instead when `versions` is empty, which deletes the whole file for good
 - [`PUT api/2.0/files/fileops/emptytrash`](../../usage-api/files/operations/empty-trash.md) (Empty the "Trash" folder), for each file directly in the trash, not for the files inside trashed folders
+- [`POST api/2.0/files/rooms/{id}/knowledgebase`](../../usage-api/rooms/ai/create-knowledge-base-from-room.md) (Create knowledge base from a room), for each copy a failed job deletes from a knowledge base it keeps
 
 Also raised by the automatic clean-up of the trash, and the clean-up of a room with a file lifetime set to delete permanently, for every file they delete.
 

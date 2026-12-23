@@ -6,7 +6,7 @@
 
 Search a folder by metadata
 
-Returns one page of the contents of a folder, filtered by metadata. The response has the same shape as for  `GET api/2.0/files/{folderId}`. Requires read access to the folder. Other callers get 403. The call changes  data of the caller only. It clears the new-item marks of the folder. It also saves a valid `sortBy` as the  default order of the account. The call ignores an unknown `sortBy`. You can repeat it. All conditions of  `metadataFilters` must match. Without a template, conditions, and `filterValue`, the call lists the folder  unfiltered. By default, the search covers the whole subtree. The AI rooms root lists rooms only. Use `count`  and `startIndex` to page through the result. The `total` field counts all matches. Take the template and  field IDs from  `GET api/2.0/files/metadata/templates`. A folder of a connected storage has no metadata, so a filter there  returns an empty page. The call returns 400 for an unknown template or field, or a field outside the named  template. It also returns 400 for more than 20 conditions or a filter in the Templates or Private section. If  the folder does not exist, the call returns 404. To combine metadata with the user, extension, or form filters,  use `GET api/2.0/files/{folderId}`.
+Returns one page of the contents of a folder, filtered by metadata. The response has the same shape as for  `GET api/2.0/files/{folderId}`. Requires read access to the folder. Other callers get 403. The call changes  data of the caller only. It clears the new-item marks of the folder. It also saves a valid `sortBy` as the  default order of the account. The `CustomOrder` value is not saved. The call ignores an unknown `sortBy`. You  can repeat it. All conditions of `metadataFilters` must match. Without a template, conditions, and  `filterValue`, the call lists the folder unfiltered. By default, the search covers the whole subtree. The AI  rooms root lists rooms only. Use `count` and `startIndex` to page through the result. The `total` field counts  all matches. Take the template and field IDs from `GET api/2.0/files/metadata/templates`. A folder of a  connected storage has no metadata, so a filter there returns an empty page. The call returns 400 for an unknown  template or field, or a field outside the named template. It also returns 400 for more than 20 conditions or a  filter in the Templates or Private section. If the folder does not exist, the call returns 404. To combine  metadata with the user, extension, or form filters, use `GET api/2.0/files/{folderId}`. If the connected storage  of the folder does not answer or fails, the call returns 502.
 
 ## Parameters
 
@@ -297,11 +297,11 @@ main();
 | **400** | Invalid metadata filter, or a metadata filter on a section that cannot apply it | - | - |
 | **403** | You don't have enough permission to view the folder content | - | - |
 | **404** | The required folder was not found | - | - |
+| **502** | The connected storage of the folder did not answer or failed to list it | - | - |
 | **401** | Unauthorized | [**ErrorApiResponse**](../../models/error-api-response.md) | - |
 | **429** | Too Many Requests. | [**ErrorApiResponse**](../../models/error-api-response.md) | `Retry-After` |
 | **500** | Internal Server Error. | [**ErrorApiResponse**](../../models/error-api-response.md) | - |
-| **502** | Bad Gateway. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
-| **503** | Service Unavailable. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
+| **503** | Service Unavailable. Returned by the server, with a Retry-After header, when another request holds the same data, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
 
 ## Return type
 

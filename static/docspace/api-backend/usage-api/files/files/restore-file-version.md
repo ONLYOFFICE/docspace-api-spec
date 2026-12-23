@@ -260,14 +260,14 @@ main();
 | Status code | Description | Type | Response headers |
 |------------- | ------------- | ------------- | -------------|
 | **200** | The editing revisions of the file after the restore | [**EditHistoryArrayWrapper**](../../models/edit-history-array-wrapper.md) | `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset` |
-| **400** | The version is missing or is already the current one | - | - |
+| **400** | The version is missing or is already the current one, `url` is not an absolute address, or the document service refuses to convert the content at `url` | - | - |
 | **402** | The restored content does not fit into the storage quota | - | - |
 | **403** | The caller may not change the version history of the file, the file is locked by somebody else, or, with `url`, may not edit the file or the file is being edited | - | - |
-| **404** | Without `url`, the file id or the requested version resolves to nothing | - | - |
+| **404** | The file id or the requested version resolves to nothing | - | - |
+| **502** | With `url`, the address did not answer or answered with an error, or the document service failed to convert the content | - | - |
 | **429** | Too Many Requests. | [**ErrorApiResponse**](../../models/error-api-response.md) | `Retry-After` |
 | **500** | Internal Server Error. | [**ErrorApiResponse**](../../models/error-api-response.md) | - |
-| **502** | Bad Gateway. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
-| **503** | Service Unavailable. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
+| **503** | Service Unavailable. Returned by the server, with a Retry-After header, when another request holds the same data, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
 
 ## Return type
 

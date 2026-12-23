@@ -6,7 +6,7 @@
 
 Save file
 
-Stores one file attachment as a draft and returns it, so its ID can be attached to a message later. `input` carries the host `path` - the DocSpace entry ID the AI backend resolves server-side - the text `content` already extracted from that file, the ONLYOFFICE numeric file `type`, and optionally a `title`; the text is what the model reads, so this operation does not open the file itself. Archives are refused outright, whatever their declared name says. Drafts are not bound to a conversation until `POST api/2.0/ai/attachments/link-to-message` is called, so an unlinked draft outlives the round that created it.
+Stores one file attachment as a draft and returns it, so its ID can be attached to a message later. `input` carries the host `path` - the DocSpace entry ID the AI backend resolves server-side - a `content` that is required and discarded, the ONLYOFFICE numeric file `type`, and optionally a `title`. The text the model reads is extracted from the file by the portal: a `.txt`, `.md`, `.json` or `.csv` file is read as UTF-8, a byte order mark honoured, so a file in a single-byte encoding comes back with U+FFFD in place of each byte that is not UTF-8; such a file is refused when its first 8192 characters hold a C0 control character (U+0000 to U+001F) other than tab, line feed, vertical tab, form feed, carriage return, Ctrl-Z or escape, which also refuses a document renamed to `.txt`. A file with no text to extract is refused, and so are archives, whatever their declared name says. Drafts are not bound to a conversation until `POST api/2.0/ai/attachments/link-to-message` is called, so an unlinked draft outlives the round that created it.
 
 ## Parameters
 
@@ -329,14 +329,14 @@ main();
 | Status code | Description | Type | Response headers |
 |------------- | ------------- | ------------- | -------------|
 | **200** | The stored draft, whose ID links it to a message later. | [**AiAttachment**](../../models/ai-attachment.md) | - |
-| **400** | The attachment payload is malformed, or `input.path` is missing or empty. A body that is not valid JSON is refused with 400 as well. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
+| **400** | The attachment payload is malformed, `input.path` is missing or empty, or the portal extracts no text from the file: an archive, a format it does not read, a document it cannot parse or that holds no text, binary bytes under a plain-text name, or a file over the extraction size limit (64 MiB unless the portal configures it otherwise; with a full-text search service configured, only a `.txt`, `.md`, `.json` or `.csv` file is held to it). A body that is not valid JSON is refused with 400 as well. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
 | **401** | Missing `asc_auth_key` cookie or `Authorization` header. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
 | **403** | AI is disabled for this portal, the caller is a guest, or the room named by `entityId` is one the caller cannot open. Relayed from the DocSpace AI service or the Files API. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
 | **404** | `input.path` names an entry that does not exist or that the caller cannot read. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
 | **413** | The request body is larger than 100 KB, the JSON parser's limit on this route. | **String** | - |
 | **500** | Unhandled failure. The reason is logged server-side and never echoed back. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
-| **502** | The AI provider could not be reached or answered with a failure of its own, or a DocSpace service answered with a body this service cannot read. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
-| **503** | The DocSpace AI service or the Files API is unavailable; its status is relayed as it came. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
+| **502** | The storage of the file did not send it in time: no byte for 30 seconds, or not the whole file within 5 minutes of starting to read it. A connected storage and the portal's own storage both answer so; the status is relayed from the DocSpace AI service. A DocSpace service that answered with a body this service cannot read gives 502 as well. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
+| **503** | The portal cannot extract text from any file now: the built-in extractor cannot start on this server, and the administrator has to look into it; relayed from the DocSpace AI service. A DocSpace AI service or Files API that is unavailable relays its 503 as well. | [**AiErrorResponse**](../../models/ai-error-response.md) | - |
 
 ## Return type
 

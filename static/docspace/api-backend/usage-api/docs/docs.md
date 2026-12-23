@@ -10,6 +10,8 @@ All URIs are relative to *https://yourportal.onlyoffice.com*, where the host is 
 | Method | HTTP request | Description |
 |------------ | ------------- | -------------|
 | [**convertFile**](convert-file.md) | **POST** /api/2.0/docs/converter | Convert a file |
+| [**fillForm**](fill-form.md) | **POST** /api/2.0/docs/fillform | Fill a form |
+| [**getFormFields**](get-form-fields.md) | **GET** /api/2.0/docs/formfields/\{fileId\} | Get form fields |
 | [**runBuilderScript**](run-builder-script.md) | **POST** /api/2.0/docs/builder | Run a document builder script |
 
 ## Authorization

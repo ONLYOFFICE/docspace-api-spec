@@ -9,6 +9,7 @@ Sent on the `file.updated` event. The body is a FileDelivery, whose `payload` is
 Raised by these REST API operations:
 
 - [`POST api/2.0/docs/builder`](../../usage-api/docs/run-builder-script.md) (Run a document builder script), for each existing file the queued script replaces
+- [`POST api/2.0/docs/fillform`](../../usage-api/docs/fill-form.md) (Fill a form), when the queued fill saves the values without `submit`, or before a submission in a virtual data room that does not complete the form
 - [`PUT api/2.0/files/file/{fileId}`](../../usage-api/files/files/update-file.md) (Update a file), for a rename that takes effect, and again for a switch to `lastVersion`
 - [`PUT api/2.0/files/file/{fileId}/comment`](../../usage-api/files/operations/update-file-comment.md) (Update a comment)
 - [`PUT api/2.0/files/file/{fileId}/lock`](../../usage-api/files/files/lock-file.md) (Lock a file), on every call, even one that changes nothing, and twice for an unlock in portal storage

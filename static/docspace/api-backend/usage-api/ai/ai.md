@@ -11,6 +11,7 @@ All URIs are relative to *https://yourportal.onlyoffice.com*, where the host is 
 |------------ | ------------- | -------------|
 | [**aiApproveToolCall**](ai/ai-approve-tool-call.md) | **POST** /api/2.0/ai/ai/approve-tool-call | Approve tool call |
 | [**aiDenyToolCall**](ai/ai-deny-tool-call.md) | **POST** /api/2.0/ai/ai/deny-tool-call | Deny tool call |
+| [**aiQueueMessages**](ai/ai-queue-messages.md) | **POST** /api/2.0/ai/ai/queue-messages | Queue messages for a running reply |
 | [**aiRegenerateStream**](ai/ai-regenerate-stream.md) | **POST** /api/2.0/ai/ai/regenerate-stream | Regenerate stream |
 | [**aiSend**](ai/ai-send.md) | **POST** /api/2.0/ai/ai/send | Run an AI action |
 | [**aiSendCustom**](ai/ai-send-custom.md) | **POST** /api/2.0/ai/ai/send-custom | Send custom |

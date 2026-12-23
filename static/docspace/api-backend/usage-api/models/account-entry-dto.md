@@ -37,6 +37,7 @@ One entry of an account search: either a user or a group.
 | **mobilePhoneActivationStatus** | [**MobilePhoneActivationStatus**](mobile-phone-activation-status.md) | The mobile phone activation status. For another account a User or a Guest always gets the default value,  as the phone itself is not returned to them. | [optional] [enum: `0`, `1`] |
 | **isSSO** | **Boolean** | Specifies if the SSO settings are enabled for the user or not. | [optional] |
 | **theme** | [**DarkThemeSettingsType**](dark-theme-settings-type.md) | The user theme settings. | [optional] [enum: `Base`, `Dark`, `System`] |
+| **pluginTheme** | **String** | The plugin theme drawn over `theme`, as the web client writes it: the plugin name and the key of one of its  themes joined by a colon. Only `GET api/2.0/people/@self` fills it. Null in other answers and when the account uses `theme` alone. | [optional] [nullable] |
 | **quotaLimit** | **Long** (int64) | The user quota limit. | [optional] [nullable] |
 | **usedSpace** | **Double** (double) | The portal used space of the user. | [optional] [nullable] |
 | **shared** | **Boolean** | Specifies whether the group can be shared or not. | [optional] [nullable] |

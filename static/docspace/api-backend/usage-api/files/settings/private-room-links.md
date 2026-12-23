@@ -2,7 +2,7 @@
 
 > BooleanWrapper privateRoomLinks(DisplayRequestDto)
 
-`PUT /api/2.0/files/settings/external/private`
+`PUT /api/2.0/files/settings/external/encrypted`
 
 Change the private room links setting
 
@@ -23,7 +23,7 @@ import TabItem from '@theme/TabItem';
 <TabItem value="curl" label="cURL">
 
 ```bash
-curl -X PUT "https://yourportal.onlyoffice.com/api/2.0/files/settings/external/private" \
+curl -X PUT "https://yourportal.onlyoffice.com/api/2.0/files/settings/external/encrypted" \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{}'
@@ -46,7 +46,7 @@ const requestOptions = {
   redirect: "follow"
 };
 
-fetch("https://yourportal.onlyoffice.com/api/2.0/files/settings/external/private", requestOptions)
+fetch("https://yourportal.onlyoffice.com/api/2.0/files/settings/external/encrypted", requestOptions)
   .then((response) => response.text())
   .then((result) => console.log(result))
   .catch((error) => console.error(error));
@@ -297,8 +297,8 @@ main();
 | **429** | Too Many Requests. | [**ErrorApiResponse**](../../models/error-api-response.md) | `Retry-After` |
 | **500** | Internal Server Error. | [**ErrorApiResponse**](../../models/error-api-response.md) | - |
 | **400** | Bad Request. | [**ErrorApiResponse**](../../models/error-api-response.md) | - |
-| **502** | Bad Gateway. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
-| **503** | Service Unavailable. Returned by the reverse proxy, response body may be HTML and not JSON. | - | - |
+| **502** | Bad Gateway. Returned by the server when a service it depends on fails, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
+| **503** | Service Unavailable. Returned by the server, with a Retry-After header, when another request holds the same data, or by the reverse proxy; a response from the proxy may have an HTML body and not JSON. | - | - |
 
 ## Return type
 

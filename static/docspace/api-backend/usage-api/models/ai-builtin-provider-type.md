@@ -18,5 +18,6 @@ Possible values:
 - `zhipu`
 - `stabilityai`
 - `gpt4all`
+- `perplexity`
 - `onlyoffice`
 - `external`

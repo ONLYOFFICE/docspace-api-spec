@@ -46,6 +46,7 @@ All URIs are relative to *https://yourportal.onlyoffice.com*, where the host is 
 | [**getCustomerServiceUsageReport**](payment/get-customer-service-usage-report.md) | **GET** /api/2.0/portal/payment/customer/usage/report | Get the service usage report status |
 | [**getDepositInvoice**](payment/get-deposit-invoice.md) | **GET** /api/2.0/portal/payment/customer/deposits/\{id\}/invoice | Get the top-up invoice |
 | [**getGlobalServiceLimit**](payment/get-global-service-limit.md) | **GET** /api/2.0/portal/payment/servicelimit/global | Get the global service limit |
+| [**getOpenDeposit**](payment/get-open-deposit.md) | **GET** /api/2.0/portal/payment/deposit/open | Get the open top-up status |
 | [**getParticipantServiceLimits**](payment/get-participant-service-limits.md) | **GET** /api/2.0/portal/payment/servicelimit/participants | Get the user service limits |
 | [**getPaymentAccount**](payment/get-payment-account.md) | **GET** /api/2.0/portal/payment/account | Get the billing account page |
 | [**getPaymentCurrencies**](payment/get-payment-currencies.md) | **GET** /api/2.0/portal/payment/currencies | Get the billing currencies |

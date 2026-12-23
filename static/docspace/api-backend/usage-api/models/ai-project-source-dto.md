@@ -1,5 +1,5 @@
 # AiProjectSourceDto
-A room linked to an AI project as its source.
+A room linked to an AI agent as its source.
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
